@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Midnight Premium theme - Deep blacks, sleek grays */
+  --background: 0 0% 4%; /* gray-950 equivalent */
+  --foreground: 0 0% 90%; /* gray-300 equivalent */
+
+  --card: 0 0% 7%; /* slightly lighter than bg */
+  --card-foreground: 0 0% 90%;
+
+  --popover: 0 0% 7%;
+  --popover-foreground: 0 0% 90%;
+
+  /* Primary is pure white for contrast */
+  --primary: 0 0% 100%;
+  --primary-foreground: 0 0% 9%;
+
+  --secondary: 0 0% 12%; /* gray-800 */
+  --secondary-foreground: 0 0% 98%;
+
+  --muted: 0 0% 12%;
+  --muted-foreground: 0 0% 60%; /* gray-500 */
+
+  --accent: 0 0% 12%;
+  --accent-foreground: 0 0% 98%;
+
+  --ring: 0 0% 100%;
+
+  --radius: 0.5rem;
+}
+
+body {
+  font-family:
+    "Outfit",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: hsl(var(--foreground));
+  color: hsl(var(--background));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Scrollbar for Dark Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333; /* Dark gray */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Lighter on hover */
+}
